@@ -18,3 +18,6 @@ class BuySellStock {
         System.out.println(maxProfit(new int[]{7, 1, 3, 4, 5, 6}));
     }
 }
+
+
+
