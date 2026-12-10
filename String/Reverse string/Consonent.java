@@ -27,3 +27,4 @@ class Consonent{
 }
     
 }
+/* Reverse only consonents */

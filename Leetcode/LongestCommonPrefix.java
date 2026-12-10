@@ -10,7 +10,7 @@ class LongestCommonPrefix{
 
         String compare = str[0];
         for(int i = 1 ; i < str.length;i++){
-            while(str[i].indexOf(compare) != 0){
+            while(str[i].indexOf(compare)!= 0){
                 compare = compare.substring(0,compare.length()-1);
             }
             if(compare.isEmpty())
