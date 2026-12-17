@@ -67,17 +67,30 @@ public class Employee {
 
         // l1.forEach(emp -> display(emp)); // print all emp data
         // Working in Hyderabad location
-        hydLocation();
+        // hydLocation();
         // getMaxSalary();
         // lessSalary();
         // femaleMaxExp();
         // maleMaxExp();
+        both();
     }
+
+    public static void both() {
+    List<Employee> result = l1.stream()
+            .filter(emp -> emp.getLOCATION().equalsIgnoreCase("Hyderabad"))
+
+            .filter(emp -> emp.getDESIGNATION().equalsIgnoreCase("Java Full Stack Developer"))
+            .collect(Collectors.toList());
+            .count();
+
+    result.forEach(emp -> display(emp));
+}
 
     public static void hydLocation() {
         List<Employee> result = l1.stream()
                 .filter(emp -> emp.getLOCATION().equalsIgnoreCase("Hyderabad"))
                 .collect(Collectors.toList());
+
 
         result.forEach(emp -> display(emp));
     }
